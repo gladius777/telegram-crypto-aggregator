@@ -1,0 +1,16 @@
+{
+  "_comment": "Reference only. The app reads from .env; this file documents the structure.",
+  "API_ID": "YOUR_API_ID",
+  "API_HASH": "YOUR_API_HASH",
+  "PHONE": "+1234567890",
+  "TARGET_CHANNEL": "@your_target_channel",
+  "SOURCE_CHANNELS": ["@channel1", "@channel2", "@channel3"],
+  "SESSION_NAME": "tg_forwarder_session",
+  "KEYWORDS": [],
+  "BLACKLIST_WORDS": ["sponsored", "ad", "casino", "scam", "pump", "dump"],
+  "DAILY_LIMIT": 0,
+  "DELAY_SECONDS": 0,
+  "LOG_FILE": "forwarder.log",
+  "POSTS_COUNTER_FILE": "posts_per_day.json",
+  "POLL_INTERVAL_SECONDS": 30
+}

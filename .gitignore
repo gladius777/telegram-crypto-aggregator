@@ -1,0 +1,41 @@
+# Telegram Aggregator – do not commit secrets or local data
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Telethon session (contains auth tokens)
+*.session
+*.session-journal
+*.session-*
+
+# Config with secrets (if used)
+config.json
+
+# Logs
+logs/
+*.log
+forwarder.log
+
+# Data
+posts_per_day.json
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
